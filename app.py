@@ -17,7 +17,7 @@ TOKEN_SECONDS = 2 * 60 * 60
 # Admin accounts come from the environment. Passwords are never stored in code.
 ADMIN_SEEDS = [
     (os.environ.get('ADMIN1_USER', 'SCRAPY XITER'), os.environ.get('ADMIN1_PASS', '')),
-    (os.environ.get('ADMIN2_USER', 'ShadowXcheatZz'), os.environ.get('ADMIN2_PASS', '6969')),
+    (os.environ.get('ADMIN2_USER', 'ShadowXcheatZz'), os.environ.get('ADMIN2_PASS', '')),
 ]
 TABLES = ['users', 'currencies', 'region_defaults', 'reseller_prices', 'transactions', 'orders', 'activity']
 SESSIONS = {}          # token -> {'name', 'exp'}
